@@ -1,7 +1,7 @@
 ## Descrição
 Permite que usuários administradores e professores possam cadastrar alunos no sistema.
 
-## Perfil
+## Perfis
 - Administrador
 - Professor
 
@@ -67,6 +67,7 @@ Permite que usuários administradores e professores possam cadastrar alunos no s
 - O campo "Tipo de Cadastro" já está selecionado com a opção "Aluno".
 - Se o usuário for Administrador, o campo "Tipo de Cadastro" exibe as opções "Administrador", "Professor" e "Aluno".
 - Se o usuário for Professor, o campo "Tipo de Cadastro" exibe somente a opção "Aluno".
+- Somente Administradores podem cadastrar professores e outros administradores.
 
 ## Telas
 Formulário vazio:
