@@ -18,13 +18,3 @@ Professores podem:
 Alunos podem:
 - Adicionar e excluir registros de peso do seu próprio usuário
 - Excluir seu próprio usuário
-
-## Telas e funcionalidades
-### Login
-Landing page com logo, slogan, botão de acessar que abre uma modal com o formulário de login (nome de usuário e senha).
-
-### Home
-- Cadastro de alunos
-- Cadastro de professores
-- Cadastro de administradores
-- Cálculo e registro de peso
