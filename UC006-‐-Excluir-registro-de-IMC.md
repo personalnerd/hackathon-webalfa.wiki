@@ -26,7 +26,7 @@ Permite que usuários excluam os registros gravados.
 4. O alerta é fechado, o registro continua na tela, nada é afetado.
 
 ## Regras de Negócio
-- Administradpores e professores podem excluir todos os registros de qualquer usuário.
+- Administradores e professores podem excluir todos os registros de qualquer usuário.
 - Alunos podem excluir os seus próprios registros.
 
 ## Telas
