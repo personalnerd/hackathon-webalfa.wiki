@@ -28,4 +28,4 @@ Alunos podem:
 - [UC006 - Excluir registro de IMC](https://github.com/personalnerd/hackathon-webalfa/wiki/UC006-%E2%80%90-Excluir-registro-de-IMC)
 - [UC007 - Excluir aluno](https://github.com/personalnerd/hackathon-webalfa/wiki/UC007-%E2%80%90-Excluir-aluno)
 - [UC008 - Excluir professor ou administrador](https://github.com/personalnerd/hackathon-webalfa/wiki/UC008-%E2%80%90-Excluir-professor-ou-administrador)
-- [UC009 - Sair do sistema]()
+- [UC009 - Sair do sistema](https://github.com/personalnerd/hackathon-webalfa/wiki/UC009-%E2%80%90-Sair-do-sistema)
