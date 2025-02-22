@@ -23,7 +23,7 @@ Alunos podem:
 - [UC001 - Cadastrar aluno](https://github.com/personalnerd/hackathon-webalfa/wiki/UC001-%E2%80%90-Cadastrar-aluno)
 - [UC002 - Cadastrar professor ou administrador](https://github.com/personalnerd/hackathon-webalfa/wiki/UC002-%E2%80%90-Cadastrar-professor-ou-administrador)
 - [UC003 - Acessar o sistema](https://github.com/personalnerd/hackathon-webalfa/wiki/UC003-%E2%80%90-Acessar-o-sistema)
-- [UC004 - Visualizar histórico do aluno]()
+- [UC004 - Visualizar histórico do aluno](https://github.com/personalnerd/hackathon-webalfa/wiki/UC004-%E2%80%90-Visualizar-hist%C3%B3rico-do-aluno)
 - [UC005 - Registrar IMC]()
 - [UC006 - Excluir registro de IMC]()
 - [UC007 - Excluir aluno]()
