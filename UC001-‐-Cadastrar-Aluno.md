@@ -6,7 +6,7 @@ Permite que usuários administradores e professores possam cadastrar alunos no s
 - Professor
 
 ## Pré-Condições
-- Administrador ou professor devidamente cadastrado e autenticado no sistema.
+- Administrador ou professor devidamente cadastrado ([UC002](https://github.com/personalnerd/hackathon-webalfa/wiki/UC002-%E2%80%90-Cadastrar-Professor-ou-Administrador)) e autenticado no sistema ([UC003](https://github.com/personalnerd/hackathon-webalfa/wiki/UC003-%E2%80%90-Acessar-o-sistema)).
 
 ## Caminho no sistema
 - Página inicial > Acessar > Novo Cadastro
