@@ -20,6 +20,6 @@ Alunos podem:
 - Excluir seu próprio usuário
 
 ## Casos de uso
-- UC001 - Cadastrar aluno
-- UC002 - Cadastrar professor ou administrador
-- UC003 - Acessar o sistema
+- [UC001 - Cadastrar aluno](https://github.com/personalnerd/hackathon-webalfa/wiki/UC001-%E2%80%90-Cadastrar-aluno)
+- [UC002 - Cadastrar professor ou administrador](https://github.com/personalnerd/hackathon-webalfa/wiki/UC002-%E2%80%90-Cadastrar-professor-ou-administrador)
+- [UC003 - Acessar o sistema](https://github.com/personalnerd/hackathon-webalfa/wiki/UC003-%E2%80%90-Acessar-o-sistema)
