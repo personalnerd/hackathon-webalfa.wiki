@@ -1,91 +1,106 @@
 ## Descrição
 Permite que usuários possam se autenticar no sistema.
 
-## Perfil
+## Perfis
 - Administrador
 - Professor
 - Aluno
 
 ## Pré-Condições
-- Usuário devidamente cadastrado.
+- Usuário devidamente cadastrado. [UC001](https://github.com/personalnerd/hackathon-webalfa/wiki/UC001-%E2%80%90-Cadastrar-Aluno), [UC002](https://github.com/personalnerd/hackathon-webalfa/wiki/UC002-%E2%80%90-Cadastrar-Professor-ou-Administrador)
 
 ## Caminho no sistema
-- Página inicial > Acessar > Novo Cadastro
+- Página inicial
 
-## Fluxo Principal
-1. Usuário preenche os campos: nome completo, nome de usuário e senha.
-2. Escolhe o tipo de cadastro "Aluno".
-3. Clica no botão "Cadastrar".
-4. O sistema exibe uma página com a mensagem: "Novo Aluno cadastrado com sucesso", informando o nome do aluno e o nome do usuário cadastrado, e os botões "Voltar para a lista" e "Novo Cadastro".
+## Fluxo Principal - Aluno
+1. Usuário clica no botão "Acessar".
+2. Preenche os campos: nome de usuário e senha.
+3. Clica no botão "Entrar".
+4. O sistema exibe a página "Registro Individual" do aluno.
+
+## Fluxo Principal - Professor ou Administrador
+1. Usuário clica no botão "Acessar".
+2. Preenche os campos: nome de usuário e senha.
+3. Clica no botão "Entrar".
+4. O sistema exibe a página Dashboard com a lista de alunos cadastrados e o botão "Área do Administrador".
 
 ## Fluxo de exceção 1
-1. Usuário não preenche nenhum campo ou não preenche todos os campos.
-2. Clica no botão "Cadastrar".
-3. O formulário exibe uma mensagem de validação "Preencha este campo" no primeiro campo não preenchido.
-4. O formulário permanece aberto e o cadastro não é efetuado.
+1. Usuário clica no botão "Acessar".
+2. Não preenche nenhum campo ou não preenche todos os campos.
+3. Clica no botão "Entrar".
+4. O formulário exibe uma mensagem de validação "Preencha este campo" no primeiro campo não preenchido.
+5. O formulário permanece aberto.
 
 ## Fluxo de exceção 2
-1. Usuário preenche os campos com um nome de usuário já existente
-2. Clica no botão "Cadastrar"
-3. O sistema exibe uma página com a mensagem de que o nome de usuário já existe e os botões "Voltar para a lista" e "Novo Cadastro".
-4. O cadastro não é efetuado.
+1. Usuário clica no botão "Acessar".
+2. Preenche os campos com um nome de usuário inexistente ou com a senha errada
+2. Clica no botão "Entrar"
+3. O sistema fecha a modal de acesso e permanece na página inicial.
 
 ## Versão BDD
-### Fluxo Principal
-- DADO que sou um usuário do tipo Professor
+### Fluxo Principal - Aluno
+- DADO que eu sou um usuário do tipo Aluno
+- QUANDO eu clico no botão "Acessar"
+  - E preencho os campos: nome de usuário e senha
+  - E clico no botão "Entrar"
+- ENTÃO o sistema exibe a página "Registro Individual" com os meus dados
+
+### Fluxo Principal - Professor ou Administrador
+- DADO que eu sou um usuário do tipo Professor
   - OU que eu sou um usuário do tipo Administrador
-- QUANDO eu acesso o formulário de novo cadastro
-  - E preencho os campos: nome completo, nome de usuário e senha
-  - E escolho o tipo de cadastro "Aluno"
-  - E clico no botão "Cadastrar"
-- ENTÃO o sistema exibe uma página com a mensagem: "Novo Aluno cadastrado com sucesso"
-  - E informa o nome do aluno e o nome do usuário cadastrado
-  - E exibe os botões "Voltar para a lista" e "Novo Cadastro"
+- QUANDO eu clico no botão "Acessar"
+  - E preencho os campos: nome de usuário e senha
+  - E clico no botão "Entrar"
+- ENTÃO o sistema exibe a página Dashboard com a lista de alunos cadastrados
+  - E exibe o botão "Área do Administrador"
 
 ### Fluxo de exceção 1
-- DADO que sou um usuário do tipo Professor
+- DADO que eu sou um usuário do tipo Professor
   - OU que eu sou um usuário do tipo Administrador
-- QUANDO eu acesso o formulário de novo cadastro
-  - E eu não preencho nenhum campo
-    - OU ou não preencho todos os campos
-  - E clico no botão "Cadastrar"
+  - OU que eu sou um usuário do tipo Aluno
+- QUANDO eu clico no botão "Acessar"
+  - E não preencho nenhum campo ou não preencho todos os campos
+  - E clico no botão "Entrar"
 - ENTÃO o formulário exibe uma mensagem de validação "Preencha este campo" no primeiro campo não preenchido
   - E o formulário permanece aberto
-  - E o cadastro não é efetuado
 
 ### Fluxo de exceção 2
-- DADO que sou um usuário do tipo Professor
+- DADO que eu sou um usuário do tipo Professor
   - OU que eu sou um usuário do tipo Administrador
-- QUANDO eu acesso o formulário de novo cadastro
-  - E preencho os campos com um nome de usuário já existente
-  - E clico no botão "Cadastrar"
-- ENTÃO o sistema exibe uma página com a mensagem de que o nome de usuário já existe
-  - E exibe os botões "Voltar para a lista" e "Novo Cadastro"
-  - E o cadastro não é efetuado
+  - OU que eu sou um usuário do tipo Aluno
+- QUANDO eu clico no botão "Acessar"
+  - E preencho os campos com um nome de usuário inexistente
+    - OU preencho os campos com a senha errada
+  - E clico no botão "Entrar"
+- ENTÃO o sistema fecha a modal de acesso
+  - E permanece na página inicial
 
 ## Regras de Negócio
 - Todos os campos são obrigatórios
-- O campo "Tipo de Cadastro" já está selecionado com a opção "Aluno".
-- Se o usuário for Administrador, o campo "Tipo de Cadastro" exibe as opções "Administrador", "Professor" e "Aluno".
-- Se o usuário for Professor, o campo "Tipo de Cadastro" exibe somente a opção "Aluno".
+- Se o usuário for Administrador ou Professor, é levado para a tela de Dashboard com a lista de alunos
+- Se o usuário for Aluno, é levado para a página de Registro Individual de seu próprio usuário
 
 ## Telas
+Página inicial:
+
+![image](https://github.com/user-attachments/assets/d7a3eb41-79d5-49c3-a53c-f810df5cd7a3)
+
 Formulário vazio:
 
-![image](https://github.com/user-attachments/assets/813a9536-2c88-40aa-be29-0222b6dd9696)
+![image](https://github.com/user-attachments/assets/c5c65f71-d10d-4c10-9350-fe62d7ad2826)
 
 Validação do formulário:
 
-![image](https://github.com/user-attachments/assets/588abdf7-952a-4953-a5dd-ee20b1dabb75)
+![image](https://github.com/user-attachments/assets/820fc109-d1d7-4cdf-97be-bb2ef8e1cc3a)
 
 Formulário preenchido:
 
-![image](https://github.com/user-attachments/assets/c0319592-9920-4513-a709-095a1f37f9e9)
+![image](https://github.com/user-attachments/assets/e175d896-69ce-42ff-ae82-91e48241c237)
 
-Cadastro concluído com sucesso:
+Dashboard:
 
-![image](https://github.com/user-attachments/assets/e3cd407e-056d-4d61-8247-2269f92c39f1)
+![image](https://github.com/user-attachments/assets/d5b2977e-1cb0-4117-86c4-6d27979ca10c)
 
-Usuário já existente:
+Página Registro Inividual:
 
-![image](https://github.com/user-attachments/assets/f369b142-7015-4796-9f6c-3a487e7f518f)
+![image](https://github.com/user-attachments/assets/79664501-600f-42e4-ae02-673261490fa7)
