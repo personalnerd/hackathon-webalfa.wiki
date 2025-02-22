@@ -18,3 +18,8 @@ Professores podem:
 Alunos podem:
 - Adicionar e excluir registros de peso do seu próprio usuário
 - Excluir seu próprio usuário
+
+## Casos de uso
+- UC001 - Cadastrar aluno
+- UC002 - Cadastrar professor ou administrador
+- UC003 - Acessar o sistema
