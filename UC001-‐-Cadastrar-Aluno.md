@@ -41,7 +41,7 @@ Permite que usuários administradores e professores possam cadastrar alunos no s
   - E informa o nome do aluno e o nome do usuário cadastrado
   - E exibe os botões "Voltar para a lista" e "Novo Cadastro"
 
-## Fluxo de exceção 1 - BDD
+### Fluxo de exceção 1
 - DADO que sou um usuário do tipo Professor
   - OU que eu sou um usuário do tipo Administrador
 - QUANDO eu acesso o formulário de novo cadastro
