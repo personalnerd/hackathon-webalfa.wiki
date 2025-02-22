@@ -24,10 +24,43 @@ Permite que usuários administradores e professores possam cadastrar alunos no s
 4. O formulário permanece aberto e o cadastro não é efetuado.
 
 ## Fluxo de exceção 2
-1. Usuário não preenche os campos com um nome de usuário já existente
+1. Usuário preenche os campos com um nome de usuário já existente
 2. Clica no botão "Cadastrar"
 3. O sistema exibe uma página com a mensagem de que o nome de usuário já existe e os botões "Voltar para a lista" e "Novo Cadastro".
 4. O cadastro não é efetuado.
+
+## Versão BDD
+### Fluxo Principal
+- DADO que sou um usuário do tipo Professor
+  - OU que eu sou um usuário do tipo Administrador
+- QUANDO eu acesso o formulário de novo cadastro
+  - E preencho os campos: nome completo, nome de usuário e senha
+  - E escolho o tipo de cadastro "Aluno"
+  - E clico no botão "Cadastrar"
+- ENTÃO o sistema exibe uma página com a mensagem: "Novo Aluno cadastrado com sucesso"
+  - E informa o nome do aluno e o nome do usuário cadastrado
+  - E exibe os botões "Voltar para a lista" e "Novo Cadastro"
+
+## Fluxo de exceção 1 - BDD
+- DADO que sou um usuário do tipo Professor
+  - OU que eu sou um usuário do tipo Administrador
+- QUANDO eu acesso o formulário de novo cadastro
+  - E eu não preencho nenhum campo
+    - OU ou não preencho todos os campos
+  - E clico no botão "Cadastrar"
+- ENTÃO o formulário exibe uma mensagem de validação "Preencha este campo" no primeiro campo não preenchido
+  - E o formulário permanece aberto
+  - E o cadastro não é efetuado
+
+### Fluxo de exceção 2
+- DADO que sou um usuário do tipo Professor
+  - OU que eu sou um usuário do tipo Administrador
+- QUANDO eu acesso o formulário de novo cadastro
+  - E preencho os campos com um nome de usuário já existente
+  - E clico no botão "Cadastrar"
+- ENTÃO o sistema exibe uma página com a mensagem de que o nome de usuário já existe
+  - E exibe os botões "Voltar para a lista" e "Novo Cadastro"
+  - E o cadastro não é efetuado
 
 ## Regras de Negócio
 - Todos os campos são obrigatórios
