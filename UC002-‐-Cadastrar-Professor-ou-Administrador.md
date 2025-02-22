@@ -7,17 +7,18 @@ Permite que usuários administradores possam cadastrar administradores ou profes
 ## Pré-Condições
 - Usuário administrador devidamente cadastrado e autenticado no sistema.
 
-## Caminho no sistema
+## Caminhos no sistema
 - Página inicial > Acessar > Novo Cadastro
+- Página Inicial > Acessar > Área do Administrador > Novo Cadastro
 
 ## Fluxo Principal
-1. Usuário preenche os campos: nome completo, nome de usuário e senha.
-2. Escolhe o tipo de cadastro "Aluno".
+1. Administrador preenche os campos: nome completo, nome de usuário e senha.
+2. Escolhe o tipo de cadastro "Professor" ou "Administrador".
 3. Clica no botão "Cadastrar".
-4. O sistema exibe uma página com a mensagem: "Novo Aluno cadastrado com sucesso", informando o nome do aluno e o nome do usuário cadastrado, e os botões "Voltar para a lista" e "Novo Cadastro".
+4. O sistema exibe uma página com a mensagem de cadastro efetuado com sucesso, informando o nome do cadastro e o nome de usuário, e os botões "Voltar para a lista" e "Novo Cadastro".
 
 ## Fluxo de exceção 1
-1. Usuário não preenche nenhum campo ou não preenche todos os campos.
+1. Administrador não preenche nenhum campo ou não preenche todos os campos.
 2. Clica no botão "Cadastrar".
 3. O formulário exibe uma mensagem de validação "Preencha este campo" no primeiro campo não preenchido.
 4. O formulário permanece aberto e o cadastro não é efetuado.
@@ -30,19 +31,18 @@ Permite que usuários administradores possam cadastrar administradores ou profes
 
 ## Versão BDD
 ### Fluxo Principal
-- DADO que sou um usuário do tipo Professor
-  - OU que eu sou um usuário do tipo Administrador
+- DADO que sou um usuário do tipo Administrador
 - QUANDO eu acesso o formulário de novo cadastro
   - E preencho os campos: nome completo, nome de usuário e senha
-  - E escolho o tipo de cadastro "Aluno"
+  - E escolho o tipo de cadastro "Professor"
+    - OU escolho o tipo de cadastro "Administrador"
   - E clico no botão "Cadastrar"
-- ENTÃO o sistema exibe uma página com a mensagem: "Novo Aluno cadastrado com sucesso"
-  - E informa o nome do aluno e o nome do usuário cadastrado
+- ENTÃO o sistema exibe uma página com a mensagem de cadastro efetuado com sucesso
+  - E informa o nome do cadastro e o nome do usuário
   - E exibe os botões "Voltar para a lista" e "Novo Cadastro"
 
 ### Fluxo de exceção 1
-- DADO que sou um usuário do tipo Professor
-  - OU que eu sou um usuário do tipo Administrador
+- DADO que sou um usuário do tipo Administrador
 - QUANDO eu acesso o formulário de novo cadastro
   - E eu não preencho nenhum campo
     - OU ou não preencho todos os campos
@@ -52,8 +52,7 @@ Permite que usuários administradores possam cadastrar administradores ou profes
   - E o cadastro não é efetuado
 
 ### Fluxo de exceção 2
-- DADO que sou um usuário do tipo Professor
-  - OU que eu sou um usuário do tipo Administrador
+- DADO que sou um usuário do tipo Administrador
 - QUANDO eu acesso o formulário de novo cadastro
   - E preencho os campos com um nome de usuário já existente
   - E clico no botão "Cadastrar"
@@ -66,6 +65,7 @@ Permite que usuários administradores possam cadastrar administradores ou profes
 - O campo "Tipo de Cadastro" já está selecionado com a opção "Aluno".
 - Se o usuário for Administrador, o campo "Tipo de Cadastro" exibe as opções "Administrador", "Professor" e "Aluno".
 - Se o usuário for Professor, o campo "Tipo de Cadastro" exibe somente a opção "Aluno".
+- Somente Administradores podem cadastrar professores e outros administradores.
 
 ## Telas
 Formulário vazio:
@@ -80,9 +80,13 @@ Formulário preenchido:
 
 ![image](https://github.com/user-attachments/assets/c0319592-9920-4513-a709-095a1f37f9e9)
 
-Cadastro concluído com sucesso:
+Cadastro de administrador concluído com sucesso:
 
-![image](https://github.com/user-attachments/assets/e3cd407e-056d-4d61-8247-2269f92c39f1)
+![image](https://github.com/user-attachments/assets/377143f8-2c6f-4cb0-bf03-4f89fe1f86fd)
+
+Cadastro de professor concluído com sucesso:
+
+![image](https://github.com/user-attachments/assets/e0aba5bc-19a4-4fda-b016-3d3f4cbe7c92)
 
 Usuário já existente:
 
