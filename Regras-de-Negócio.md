@@ -8,6 +8,8 @@
 - Cadastrar e excluir registros de peso dos alunos, admins e professores
 - Acessar a área administrativa e visualizar e excluir cadastros de admins e professores
 
+_Obs: O usuário administradore de id 1 (admin) não pode ser excluído_
+
 ### Professores podem:
 - Cadastrar e excluir alunos
 - Adicionar e excluir registros de peso dos alunos
@@ -16,6 +18,3 @@
 ### Alunos podem:
 - Adicionar e excluir registros de peso do seu próprio usuário
 - Excluir seu próprio usuário
-
-## Exceções
-- O super usuário de id 1 (admin) não pode ser excluído
