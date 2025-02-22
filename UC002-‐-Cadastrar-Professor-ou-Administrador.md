@@ -1,13 +1,11 @@
 ## Descrição
-Permite que usuários possam se autenticar no sistema.
+Permite que usuários administradores possam cadastrar administradores ou professores no sistema.
 
 ## Perfil
 - Administrador
-- Professor
-- Aluno
 
 ## Pré-Condições
-- Usuário devidamente cadastrado.
+- Usuário administrador devidamente cadastrado e autenticado no sistema.
 
 ## Caminho no sistema
 - Página inicial > Acessar > Novo Cadastro
