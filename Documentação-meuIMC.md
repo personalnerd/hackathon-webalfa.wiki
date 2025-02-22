@@ -10,6 +10,7 @@ Uma academia precisa de um programa para acompanhamento da evolução dos seus a
 - HTML/CSS/SASS
 - Bootstrap
 
+## Publicação
 O sistema está publicado e funcionando no endereço [https://personalnerd.net.br/meuimc](https://personalnerd.net.br/meuimc)
 
 Para testar o sistema:
