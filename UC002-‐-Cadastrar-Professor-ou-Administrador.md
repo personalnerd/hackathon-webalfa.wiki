@@ -5,7 +5,7 @@ Permite que usuários administradores possam cadastrar administradores ou profes
 - Administrador
 
 ## Pré-Condições
-- Usuário administrador devidamente cadastrado e autenticado no sistema.
+- Usuário Administrador devidamente cadastrado ([UC002](https://github.com/personalnerd/hackathon-webalfa/wiki/UC002-%E2%80%90-Cadastrar-Professor-ou-Administrador)) e autenticado no sistema ([UC003](https://github.com/personalnerd/hackathon-webalfa/wiki/UC003-%E2%80%90-Acessar-o-sistema)).
 
 ## Caminhos no sistema
 - Página inicial > Acessar > Novo Cadastro
