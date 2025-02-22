@@ -25,7 +25,7 @@ Alunos podem:
 - [UC003 - Acessar o sistema](https://github.com/personalnerd/hackathon-webalfa/wiki/UC003-%E2%80%90-Acessar-o-sistema)
 - [UC004 - Visualizar histórico do aluno](https://github.com/personalnerd/hackathon-webalfa/wiki/UC004-%E2%80%90-Visualizar-hist%C3%B3rico-do-aluno)
 - [UC005 - Registrar IMC](https://github.com/personalnerd/hackathon-webalfa/wiki/UC005-%E2%80%90-Registrar-IMC)
-- [UC006 - Excluir registro de IMC]()
+- [UC006 - Excluir registro de IMC](https://github.com/personalnerd/hackathon-webalfa/wiki/UC006-%E2%80%90-Excluir-registro-de-IMC)
 - [UC007 - Excluir aluno]()
 - [UC008 - Excluir professor ou administrador]()
 - [UC009 - Sair do sistema]()
