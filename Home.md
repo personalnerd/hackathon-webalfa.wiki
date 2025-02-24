@@ -21,3 +21,27 @@ O sistema está publicado e funcionando no endereço [https://personalnerd.net.b
 Para testar o sistema:
 - User: admin
 - Senha: 4dm1n*
+
+# Telas do Sistema
+### Página Inicial
+Logo, apresentação do sistema e botão de acessar.
+O botão abre uma modal para login.
+
+### Dashboard
+Página inicial acessível pelos usuários administradores e professores.
+Lista os alunos cadastrados.
+Para cada aluno, um botão para visualizar o registro individual.
+Acima o botão "Novo cadastro" abre uma modal para adicionar um novo cadastro (nome completo, nome de usuário, senha e tipo de cadastro)
+Abaixo o botão "Área do Administrador".
+
+### Registro Individual
+Ao acessar o registro individual, exibe o histórico de registros de IMC e, em destaque, detalhes do último registro.
+Acima o botão "Novo registro" e um ícone para excluir o cadastro do usuário.
+Para cada registro, um botão para excluir.
+
+#### Cálculo de IMC
+Ao adicionar novo registro, um formulário para adicionar o peso e altura, um botão para calcular e outro para gravar.
+
+### Área do Administrador
+Um painel exibindo a quantidade de registros criados, categorizados por tipo, e a lista de usuários administradores e professores.
+Acima o botão "Novo cadastro" abre uma modal para adicionar um novo cadastro.
